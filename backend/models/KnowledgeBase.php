@@ -7,8 +7,7 @@ class KnowledgeBase {
     private PDO $db;
 
     public function __construct() {
-        $database = new Database();
-        $this->db = $database->getConnection();
+        $this->db = Database::getConnection();
     }
 
     public function getAllArticles(?int $categoryId = null, ?string $search = null): array {
